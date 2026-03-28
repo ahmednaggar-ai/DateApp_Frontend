@@ -1,0 +1,7 @@
+<h1 class="text-3xl font-bold underline text-center">{{ title }}</h1>
+
+@for (member of members(); track member.id) {
+  <div class="text-xl font-bold">{{ member.displayName }}</div>
+  <div>{{ member.email }}</div>
+}
+<button class="btn btn-primary">Default</button>
